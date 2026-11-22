@@ -22,6 +22,14 @@
     justify-content: center;
 }
 
+.intro figure figcaption{
+    width: 100%;
+    font-weight: bold;
+    margin-top: 1.5em;
+    font-size: 1rem;
+    font-family: "Belleza", sans-serif;
+} 
+
 .titulo2{
     color: rgb(234, 140, 27);
     text-align: center;
