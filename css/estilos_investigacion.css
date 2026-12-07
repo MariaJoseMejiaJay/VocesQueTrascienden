@@ -338,3 +338,22 @@ figure img.imagen-grande {
     }
 
 }
+
+
+/* Visibilidad de retratos según el tamaño de pantalla */
+
+.cuerpo figure.retrato-movil {
+    display: none;
+}
+
+@media (max-width: 768px) {
+
+    .cuerpo figure.persona-retrato {
+        display: none;
+    }
+
+    .cuerpo figure.retrato-movil {
+        display: block;
+    }
+
+}
