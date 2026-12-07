@@ -210,6 +210,32 @@ figure img.imagen-grande {
     display: none;
 }
 
+/* =========================================================
+   RETRATOS LATERALES CON TEXTO ENVOLVENTE
+========================================================= */
+
+.persona-bloque {
+    display: flow-root;
+}
+
+.cuerpo .persona-retrato {
+    float: right;
+    width: 45%;
+    margin: 0 0 1.2rem 1.8rem;
+    padding: 0;
+}
+
+.cuerpo .persona-retrato img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+}
+
+.cuerpo .persona-retrato figcaption {
+    margin-top: 0.6rem;
+}
+
 /* DISEÑO RESPONSIVE */
 
 /*Media Query para pantallas pequeñas tipo tablet */
@@ -221,6 +247,14 @@ figure img.imagen-grande {
 
 
 /* Media Query para pantallas tipo celular  */
+
+@media (max-width: 480px) {
+    .cuerpo .persona-retrato {
+        width: 100%;
+    }
+}
+
+
 @media (max-width: 768px) {
 
     .intro{
@@ -296,4 +330,11 @@ figure img.imagen-grande {
     #portada_pesca_pc{
         display: none;
     }
+
+    .cuerpo .persona-retrato {
+        float: none;
+        width: 75%;
+        margin: 1.5rem auto;
+    }
+
 }
